@@ -1,8 +1,8 @@
 Consolidated Threat Intelligence Blocklist — Stats
-Generated: 2026-11-28 12:36 UTC
+Generated: 2026-11-29 12:49 UTC
 =======================================================
 
-Total unique entries: 54376
+Total unique entries: 52161
 Whitelisted (excluded): 0
 Feeds downloaded: 15/15
 Custom blocklist: 256 entries
@@ -13,17 +13,17 @@ Spamhaus DROP                      1726        0     1726  hijacked
 Spamhaus DROPv6                      90       90        0  hijacked
 Feodo Tracker                         5        0        5  botnet
 SSL Blacklist                         0        0        0  malware
-C2-Tracker All                     3437     3435        2  c2
-CINS Army                         15000     9803     5197  attacks
-DShield Block                        20        1       19  attacks
-FireHOL DShield 30d                  77       46       31  attacks
-Blocklist.de All                  25192    18550     6642  attacks
-GreenSnow                          2281     1054     1227  attacks
-Emerging Threats                   1760       12     1748  attacks
-OpenDBL Bruteforce                  582        0      582  attacks
-OpenDBL ET Known                    577       14      563  attacks
-Stamparm ipsum L3                 17845     5993    11852  aggregated
-OpenDBL Tor Exit                   1261     1126      135  tor
+C2-Tracker All                     3437     3436        1  c2
+CINS Army                         15000    10498     4502  attacks
+DShield Block                        20        0       20  attacks
+FireHOL DShield 30d                  75       43       32  attacks
+Blocklist.de All                  22738    16092     6646  attacks
+GreenSnow                          2438     1120     1318  attacks
+Emerging Threats                   1760       14     1746  attacks
+OpenDBL Bruteforce                  584        2      582  attacks
+OpenDBL ET Known                    577       23      554  attacks
+Stamparm ipsum L3                 17418     6076    11342  aggregated
+OpenDBL Tor Exit                   1262     1133      129  tor
 Custom blocklist                    256      256        0  manual
 
 =======================================================
