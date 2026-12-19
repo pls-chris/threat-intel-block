@@ -1,30 +1,29 @@
 Consolidated Threat Intelligence Blocklist — Stats
-Generated: 2026-12-18 10:13 UTC
+Generated: 2026-12-19 09:46 UTC
 =======================================================
 
-Total unique entries: 55404
+Total unique entries: 56885
 Whitelisted (excluded): 0
-Feeds downloaded: 12/15
-Feeds failed: OpenDBL Bruteforce, OpenDBL ET Known, OpenDBL Tor Exit
+Feeds downloaded: 15/15
 Custom blocklist: 256 entries
 
 Feed                            Entries   Unique  Overlap  Category
 ------------------------------ -------- -------- --------  ------------
-Spamhaus DROP                      1762       11     1751  hijacked
+Spamhaus DROP                      1762        0     1762  hijacked
 Spamhaus DROPv6                      91       91        0  hijacked
 Feodo Tracker                         5        0        5  botnet
 SSL Blacklist                         0        0        0  malware
 C2-Tracker All                     3437     3436        1  c2
-CINS Army                         15000     8777     6223  attacks
-DShield Block                        20        2       18  attacks
-FireHOL DShield 30d                  74       44       30  attacks
-Blocklist.de All                  26397    19057     7340  attacks
-GreenSnow                          3138     1543     1595  attacks
-Emerging Threats                   1775        2     1773  attacks
-OpenDBL Bruteforce               FAILED        0        0  attacks
-OpenDBL ET Known                 FAILED        0        0  attacks
-Stamparm ipsum L3                 20268     6918    13350  aggregated
-OpenDBL Tor Exit                 FAILED        0        0  tor
+CINS Army                         15000     8091     6909  attacks
+DShield Block                        20        1       19  attacks
+FireHOL DShield 30d                  75       43       32  attacks
+Blocklist.de All                  26513    18900     7613  attacks
+GreenSnow                          3112     1552     1560  attacks
+Emerging Threats                   1786        2     1784  attacks
+OpenDBL Bruteforce                 1857        3     1854  attacks
+OpenDBL ET Known                   1819       11     1808  attacks
+Stamparm ipsum L3                 21163     6002    15161  aggregated
+OpenDBL Tor Exit                   1350     1178      172  tor
 Custom blocklist                    256      256        0  manual
 
 =======================================================
