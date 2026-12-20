@@ -1,8 +1,8 @@
 Consolidated Threat Intelligence Blocklist — Stats
-Generated: 2026-12-19 09:46 UTC
+Generated: 2026-12-20 09:50 UTC
 =======================================================
 
-Total unique entries: 56885
+Total unique entries: 58881
 Whitelisted (excluded): 0
 Feeds downloaded: 15/15
 Custom blocklist: 256 entries
@@ -14,16 +14,16 @@ Spamhaus DROPv6                      91       91        0  hijacked
 Feodo Tracker                         5        0        5  botnet
 SSL Blacklist                         0        0        0  malware
 C2-Tracker All                     3437     3436        1  c2
-CINS Army                         15000     8091     6909  attacks
-DShield Block                        20        1       19  attacks
+CINS Army                         15000     9317     5683  attacks
+DShield Block                        20        0       20  attacks
 FireHOL DShield 30d                  75       43       32  attacks
-Blocklist.de All                  26513    18900     7613  attacks
-GreenSnow                          3112     1552     1560  attacks
-Emerging Threats                   1786        2     1784  attacks
-OpenDBL Bruteforce                 1857        3     1854  attacks
-OpenDBL ET Known                   1819       11     1808  attacks
-Stamparm ipsum L3                 21163     6002    15161  aggregated
-OpenDBL Tor Exit                   1350     1178      172  tor
+Blocklist.de All                  28292    21170     7122  attacks
+GreenSnow                          2403     1597      806  attacks
+Emerging Threats                   1786        0     1786  attacks
+OpenDBL Bruteforce                 1843        2     1841  attacks
+OpenDBL ET Known                   1819       30     1789  attacks
+Stamparm ipsum L3                 19477     6345    13132  aggregated
+OpenDBL Tor Exit                   1351     1189      162  tor
 Custom blocklist                    256      256        0  manual
 
 =======================================================
