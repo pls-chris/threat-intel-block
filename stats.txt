@@ -1,29 +1,29 @@
 Consolidated Threat Intelligence Blocklist — Stats
-Generated: 2026-12-20 09:50 UTC
+Generated: 2026-12-21 11:24 UTC
 =======================================================
 
-Total unique entries: 58881
+Total unique entries: 58252
 Whitelisted (excluded): 0
 Feeds downloaded: 15/15
 Custom blocklist: 256 entries
 
 Feed                            Entries   Unique  Overlap  Category
 ------------------------------ -------- -------- --------  ------------
-Spamhaus DROP                      1762        0     1762  hijacked
+Spamhaus DROP                      1761        6     1755  hijacked
 Spamhaus DROPv6                      91       91        0  hijacked
 Feodo Tracker                         5        0        5  botnet
 SSL Blacklist                         0        0        0  malware
-C2-Tracker All                     3437     3436        1  c2
-CINS Army                         15000     9317     5683  attacks
+C2-Tracker All                     3437     3437        0  c2
+CINS Army                         15000     9767     5233  attacks
 DShield Block                        20        0       20  attacks
 FireHOL DShield 30d                  75       43       32  attacks
-Blocklist.de All                  28292    21170     7122  attacks
-GreenSnow                          2403     1597      806  attacks
-Emerging Threats                   1786        0     1786  attacks
-OpenDBL Bruteforce                 1843        2     1841  attacks
-OpenDBL ET Known                   1819       30     1789  attacks
-Stamparm ipsum L3                 19477     6345    13132  aggregated
-OpenDBL Tor Exit                   1351     1189      162  tor
+Blocklist.de All                  27846    20757     7089  attacks
+GreenSnow                          1544     1026      518  attacks
+Emerging Threats                   1786        7     1779  attacks
+OpenDBL Bruteforce                 1852        6     1846  attacks
+OpenDBL ET Known                   1819       41     1778  attacks
+Stamparm ipsum L3                 19439     6736    12703  aggregated
+OpenDBL Tor Exit                   1347     1150      197  tor
 Custom blocklist                    256      256        0  manual
 
 =======================================================
