@@ -1,11 +1,10 @@
 Consolidated Threat Intelligence Blocklist — Stats
-Generated: 2026-12-25 11:15 UTC
+Generated: 2026-12-26 10:45 UTC
 =======================================================
 
-Total unique entries: 54072
+Total unique entries: 57247
 Whitelisted (excluded): 0
-Feeds downloaded: 14/15
-Feeds failed: C2-Tracker All
+Feeds downloaded: 15/15
 Custom blocklist: 256 entries
 
 Feed                            Entries   Unique  Overlap  Category
@@ -14,17 +13,17 @@ Spamhaus DROP                      1767        0     1767  hijacked
 Spamhaus DROPv6                      91       91        0  hijacked
 Feodo Tracker                         5        0        5  botnet
 SSL Blacklist                         0        0        0  malware
-C2-Tracker All                   FAILED        0        0  c2
-CINS Army                         15000     9739     5261  attacks
-DShield Block                        20        2       18  attacks
-FireHOL DShield 30d                  72       37       35  attacks
-Blocklist.de All                  26688    19395     7293  attacks
-GreenSnow                          1376      894      482  attacks
-Emerging Threats                   1791        1     1790  attacks
-OpenDBL Bruteforce                 1891        6     1885  attacks
-OpenDBL ET Known                   1882       20     1862  attacks
-Stamparm ipsum L3                 20013     7248    12765  aggregated
-OpenDBL Tor Exit                   1346     1139      207  tor
+C2-Tracker All                     3437     3437        0  c2
+CINS Army                         15000     9612     5388  attacks
+DShield Block                        20        1       19  attacks
+FireHOL DShield 30d                  72       36       36  attacks
+Blocklist.de All                  26034    18453     7581  attacks
+GreenSnow                          2201     1370      831  attacks
+Emerging Threats                   1791        0     1791  attacks
+OpenDBL Bruteforce                 1887        7     1880  attacks
+OpenDBL ET Known                   1882       34     1848  attacks
+Stamparm ipsum L3                 20313     7041    13272  aggregated
+OpenDBL Tor Exit                   1348     1143      205  tor
 Custom blocklist                    256      256        0  manual
 
 =======================================================
