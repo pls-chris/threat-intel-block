@@ -1,8 +1,8 @@
 Consolidated Threat Intelligence Blocklist — Stats
-Generated: 2026-12-29 11:53 UTC
+Generated: 2026-12-30 11:28 UTC
 =======================================================
 
-Total unique entries: 58049
+Total unique entries: 57523
 Whitelisted (excluded): 0
 Feeds downloaded: 15/15
 Custom blocklist: 256 entries
@@ -14,17 +14,17 @@ Spamhaus DROPv6                      91       91        0  hijacked
 Feodo Tracker                         5        0        5  botnet
 SSL Blacklist                         0        0        0  malware
 C2-Tracker All                     3437     3437        0  c2
-CINS Army                         15000     9394     5606  attacks
-DShield Block                        20        2       18  attacks
-FireHOL DShield 30d                  72       36       36  attacks
-Blocklist.de All                  26693    19318     7375  attacks
-GreenSnow                          1513      999      514  attacks
-Emerging Threats                   1790        1     1789  attacks
-OpenDBL Bruteforce                 1866        3     1863  attacks
-OpenDBL ET Known                   1863       17     1846  attacks
-Stamparm ipsum L3                 20791     7648    13143  aggregated
-OpenDBL Tor Exit                   1347     1186      161  tor
-Custom blocklist                    256      256        0  manual
+CINS Army                         15000     9632     5368  attacks
+DShield Block                        20        1       19  attacks
+FireHOL DShield 30d                  72       41       31  attacks
+Blocklist.de All                  26261    18559     7702  attacks
+GreenSnow                          1544     1043      501  attacks
+Emerging Threats                   1790        0     1790  attacks
+OpenDBL Bruteforce                 1875        3     1872  attacks
+OpenDBL ET Known                   1854        9     1845  attacks
+Stamparm ipsum L3                 20737     7543    13194  aggregated
+OpenDBL Tor Exit                   1347     1160      187  tor
+Custom blocklist                    256      251        5  manual
 
 =======================================================
 Overlap = entries also found in other feeds
