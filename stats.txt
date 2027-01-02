@@ -1,8 +1,8 @@
 Consolidated Threat Intelligence Blocklist — Stats
-Generated: 2027-01-01 12:00 UTC
+Generated: 2027-01-02 10:59 UTC
 =======================================================
 
-Total unique entries: 59117
+Total unique entries: 57339
 Whitelisted (excluded): 0
 Feeds downloaded: 15/15
 Custom blocklist: 256 entries
@@ -13,17 +13,17 @@ Spamhaus DROP                      1766        0     1766  hijacked
 Spamhaus DROPv6                      91       91        0  hijacked
 Feodo Tracker                         5        0        5  botnet
 SSL Blacklist                         0        0        0  malware
-C2-Tracker All                     3437     3437        0  c2
-CINS Army                         15000     9672     5328  attacks
-DShield Block                        20        0       20  attacks
-FireHOL DShield 30d                  70       37       33  attacks
-Blocklist.de All                  26549    19237     7312  attacks
-GreenSnow                          1940     1131      809  attacks
+C2-Tracker All                     3437     3436        1  c2
+CINS Army                         15000     9469     5531  attacks
+DShield Block                        20        1       19  attacks
+FireHOL DShield 30d                  70       39       31  attacks
+Blocklist.de All                  24152    16713     7439  attacks
+GreenSnow                          2372     1313     1059  attacks
 Emerging Threats                   1787        1     1786  attacks
 OpenDBL Bruteforce                 1942        3     1939  attacks
-OpenDBL ET Known                   1970       30     1940  attacks
-Stamparm ipsum L3                 21533     8595    12938  aggregated
-OpenDBL Tor Exit                   1346     1153      193  tor
+OpenDBL ET Known                   1970       37     1933  attacks
+Stamparm ipsum L3                 22210     8904    13306  aggregated
+OpenDBL Tor Exit                   1345     1188      157  tor
 Custom blocklist                    256      254        2  manual
 
 =======================================================
